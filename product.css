@@ -1,0 +1,136 @@
+/* ===============================================================
+   Product detail page styles — v5
+   =============================================================== */
+
+.breadcrumb { padding: 22px 0 0; font-family: 'Inter', sans-serif; font-size: 13px; color: var(--mute); }
+.breadcrumb a:hover { color: var(--sky-mid); }
+.breadcrumb .sep { margin: 0 8px; opacity: .4; }
+
+.pd-hero { padding: clamp(28px, 4vw, 56px) 0 clamp(48px, 6vw, 80px); }
+.pd-grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: clamp(28px, 4vw, 56px); align-items: start; }
+
+.pd-gallery { position: sticky; top: 92px; }
+.pd-main-img {
+  aspect-ratio: 1 / 1; border-radius: var(--r-xl);
+  background: linear-gradient(135deg, var(--sky-pale) 0%, #fff 60%, var(--stone) 100%);
+  display: flex; align-items: center; justify-content: center;
+  padding: 14% 12%; overflow: hidden; box-shadow: var(--shadow-card);
+}
+.pd-main-img img {
+  width: 100%; height: 100%; object-fit: contain;
+  filter: drop-shadow(0 24px 40px rgba(0,0,0,.15));
+  transition: transform .35s ease;
+}
+.pd-thumbs { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; margin-top: 12px; }
+.pd-thumb {
+  aspect-ratio: 1 / 1; border-radius: var(--r-md);
+  background: var(--sky-pale); border: 1.5px solid var(--line);
+  overflow: hidden; cursor: pointer; padding: 12%;
+  display: flex; align-items: center; justify-content: center;
+  transition: border-color .2s ease, transform .2s ease;
+}
+.pd-thumb img { width: 100%; height: 100%; object-fit: contain; }
+.pd-thumb:hover { transform: translateY(-2px); }
+.pd-thumb.active { border-color: var(--sky); box-shadow: 0 0 0 3px var(--sky-pale); }
+
+.pd-info .eyebrow { margin-bottom: 14px; }
+.pd-info h1 {
+  font-family: 'DM Serif Display', serif;
+  font-size: clamp(2rem, 4vw, 3.2rem); font-weight: 400;
+  letter-spacing: -0.02em; margin-bottom: 12px;
+}
+html[data-lang="zh"] .pd-info h1 { font-family: 'Noto Serif TC', serif; }
+.pd-tagline {
+  font-family: 'Inter', sans-serif;
+  font-size: clamp(1.05rem, 1.5vw, 1.2rem); color: var(--ink-soft);
+  margin: 0 0 24px; max-width: 48ch; line-height: 1.55;
+}
+.pd-price-block { display: flex; align-items: baseline; gap: 12px; margin-bottom: 26px; }
+.pd-price {
+  font-family: 'DM Serif Display', serif;
+  font-size: 2.4rem; font-weight: 400; letter-spacing: -0.02em; color: var(--ink);
+}
+.pd-price-note { font-family: 'Inter', sans-serif; font-size: 13px; color: var(--mute); }
+.pd-bulk {
+  background: var(--sky-pale); color: var(--sky-mid);
+  font-family: 'Inter', sans-serif; font-size: 12px; font-weight: 600;
+  padding: 6px 14px; border-radius: 999px;
+  border: 1px solid var(--sky-light); letter-spacing: 0.02em;
+}
+
+.pd-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 36px; }
+.pd-actions .btn { padding: 14px 24px; }
+
+.pd-quick {
+  display: grid; grid-template-columns: repeat(2, 1fr);
+  gap: 1px; margin-bottom: 32px;
+  background: var(--line); border: 1px solid var(--line);
+  border-radius: var(--r-md); overflow: hidden;
+}
+.pd-quick-item { display: flex; flex-direction: column; gap: 4px; background: var(--white); padding: 16px 20px; }
+.pd-quick-item .k {
+  font-family: 'Inter', sans-serif; font-size: 11px; font-weight: 600;
+  letter-spacing: 0.10em; text-transform: uppercase; color: var(--mute);
+}
+html[data-lang="zh"] .pd-quick-item .k { letter-spacing: 0.04em; text-transform: none; }
+.pd-quick-item .v { font-family: 'Inter', sans-serif; font-weight: 600; color: var(--ink); font-size: 0.95rem; }
+
+.pd-section { margin-bottom: 28px; }
+.pd-section h2 {
+  font-family: 'Inter', sans-serif; font-size: 10.5px; font-weight: 600;
+  letter-spacing: 0.16em; text-transform: uppercase; color: var(--sky-mid); margin-bottom: 14px;
+}
+
+.pd-features { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+.pd-features li {
+  display: grid; grid-template-columns: 22px 1fr; gap: 14px; align-items: start;
+  font-family: 'Inter', sans-serif; color: var(--ink); font-size: 15px; line-height: 1.55;
+}
+.pd-features li::before {
+  content: ""; width: 22px; height: 22px; border-radius: 50%;
+  background: var(--sky-pale);
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%230891B2' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><polyline points='20 6 9 17 4 12'/></svg>");
+  background-repeat: no-repeat; background-position: center;
+  margin-top: 2px; flex-shrink: 0;
+}
+
+.pd-specs { background: #fff; border: 1px solid var(--line); border-radius: var(--r-md); overflow: hidden; }
+.pd-specs dl { margin: 0; display: grid; grid-template-columns: 1fr 1fr; }
+.pd-specs dt, .pd-specs dd {
+  padding: 13px 20px; border-bottom: 1px solid var(--line); margin: 0;
+  font-family: 'Inter', sans-serif; font-size: 14px;
+}
+.pd-specs dt { color: var(--mute); font-weight: 500; background: var(--sky-pale); }
+.pd-specs dd { color: var(--ink); font-weight: 500; }
+.pd-specs dt:last-of-type, .pd-specs dd:last-of-type { border-bottom: 0; }
+
+.pd-sticky {
+  position: fixed; bottom: 16px; left: 50%; transform: translateX(-50%);
+  z-index: 40; background: rgba(11,25,38,.94); backdrop-filter: blur(14px);
+  color: #fff; border-radius: 999px;
+  padding: 8px 8px 8px 22px;
+  display: flex; align-items: center; gap: 16px;
+  box-shadow: 0 20px 40px -16px rgba(0,0,0,.40);
+  opacity: 0; pointer-events: none;
+  transition: opacity .3s ease, transform .3s ease;
+  font-family: 'Inter', sans-serif; font-size: 14px;
+  max-width: calc(100% - 32px);
+}
+.pd-sticky.show { opacity: 1; pointer-events: auto; transform: translateX(-50%) translateY(-2px); }
+.pd-sticky .sticky-name { font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 38vw; }
+.pd-sticky .btn { background: rgba(255,255,255,.95); color: var(--sky-deep); padding: 10px 18px; }
+.pd-sticky .btn:hover { background: #fff; }
+
+.pd-related .section-head { margin-bottom: 28px; }
+
+@media (max-width: 980px) {
+  .pd-grid { grid-template-columns: 1fr; }
+  .pd-gallery { position: relative; top: 0; }
+  .pd-thumbs { grid-template-columns: repeat(4, 1fr); }
+}
+@media (max-width: 720px) {
+  .pd-quick { grid-template-columns: 1fr 1fr; }
+  .pd-specs dl { grid-template-columns: 1fr 1.3fr; }
+  .pd-sticky .sticky-name { display: none; }
+  .pd-sticky { padding: 6px 6px 6px 18px; gap: 10px; }
+}

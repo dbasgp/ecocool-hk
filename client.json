@@ -1,0 +1,16 @@
+{
+  "name": "EcoCool",
+  "domains": ["ecocool.hk", "www.ecocool.hk"],
+  "default_locale": "en",
+  "locales": ["en"],
+  "focus": "Hong Kong distributor of DBA evaporative air coolers, portable air conditioners and industrial fans",
+  "based_in": "Hong Kong",
+  "parent_brand": "DBA",
+  "contacts": {
+    "email": "hello@ecocool.hk",
+    "whatsapp": "+85254880850",
+    "phone": "+85225411611",
+    "address": "Hong Kong"
+  },
+  "notes": "Catalog built from dba.hk and cooler.hk product feeds (crawl date 2026-05-23). Product imagery is hot-linked from Shopify CDN until client supplies own photography. Pricing reflects single-unit standard prices; bulk discount tiers exist (10/20/25% off at 1/2/3+ units)."
+}

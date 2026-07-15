@@ -1,0 +1,6 @@
+/products              /shop.html             301
+/products/             /shop.html             301
+/collections/*         /shop.html             301
+/about                 /about.html            301
+/contact               /contact.html          301
+/index                 /                      301
