@@ -24,12 +24,14 @@
       const open = document.body.classList.toggle("menu-open");
       toggle.setAttribute("aria-expanded", open ? "true" : "false");
       sheet.setAttribute("aria-hidden", open ? "false" : "true");
+      sheet.inert = !open; // keep closed-menu links out of the tab order
     });
     sheet.querySelectorAll("a").forEach(a => {
       a.addEventListener("click", () => {
         document.body.classList.remove("menu-open");
         toggle.setAttribute("aria-expanded", "false");
         sheet.setAttribute("aria-hidden", "true");
+        sheet.inert = true;
       });
     });
   }
