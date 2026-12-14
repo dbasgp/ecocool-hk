@@ -315,9 +315,9 @@ window.ECOCOOL_PRODUCTS = [
     weight:    "26 kg",
     dims:      "753 × 483 × 1208 mm",
     voltage:   "220–240 V · 50 Hz",
-    image: "https://www.cooler.hk/cdn/shop/files/DEBI002C-H-BLACK_1024x1024.jpg",
+    image: "https://www.dba.hk/cdn/shop/files/DEBI002C-H_BLACK.jpg",
     gallery: [
-      "https://www.cooler.hk/cdn/shop/files/DEBI002C-H-BLACK_1024x1024.jpg",
+      "https://www.dba.hk/cdn/shop/files/DEBI002C-H_BLACK.jpg",
       "https://www.cooler.hk/cdn/shop/files/DEBI002C-H-04_medium.jpg",
       "https://www.cooler.hk/cdn/shop/files/DEBI002C-H-06_medium.jpg"
     ],
